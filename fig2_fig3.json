@@ -1,0 +1,15 @@
+{
+  "fig2": {
+    "certified": 3,
+    "leaves": 8,
+    "p95_smote5": 0.16216664015897764,
+    "p95_apma": 0.039619552690919706
+  },
+  "fig3_far_fraction": {
+    "SMOTE-5": 0.28,
+    "Simplex-5": 0.3875,
+    "PCA-MOS": 0.7625,
+    "DAE-MOS": 0.8,
+    "APMA": 0.0925
+  }
+}
